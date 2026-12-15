@@ -2,6 +2,10 @@
 
 Учебный проект по созданию и обучению небольшой авторегрессионной языковой модели на PyTorch. Модель предсказывает следующий токен и используется для экспериментов с генерацией историй на TinyStories.
 
+Файлы модели: [Hugging Face — Ersojmai/my_gpt](https://huggingface.co/Ersojmai/my_gpt/tree/main).
+
+Установка зависимостей: `pip install -r requirements.txt`.
+
 ## Что сделано
 
 - Реализован GPT с каузальным attention, Grouped Query Attention (GQA), позиционными кодировками RoPE и блоками Transformer.

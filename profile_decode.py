@@ -8,7 +8,7 @@ gpt.eval()
 data = torch.randint(0, 1024, (1, 4096), dtype=torch.long).to(device)
 
 with torch.inference_mode():
-    kv_cache = KVCache(6, 1, 12, 4096, 64, torch.device("cuda"))
+    kv_cache = KVCache(6, 1, 4, 4096, 64, torch.device("cuda"))
     gpt(data[:, :4095], kv_cache)
     # with torch.inference_mode():
     #     for _ in range(5):

@@ -4,7 +4,7 @@ from torch.nn import functional as F
 
 from kv_cache import KVCache
 
-class Attension(nn.Module):
+class Attention(nn.Module):
     def __init__(self, d_model=768, n_heads=12, n_kv_heads=4):
         super().__init__()
         assert d_model % n_heads == 0
@@ -60,7 +60,7 @@ class TransformerBlock(nn.Module):
     def __init__(self, layer_idx: int, d_model=768, n_heads=12, n_kv_heads=4):
         super().__init__()
         self.layer_idx = layer_idx
-        self.attn = Attension(d_model, n_heads, n_kv_heads=n_kv_heads)
+        self.attn = Attention(d_model, n_heads, n_kv_heads=n_kv_heads)
 
         self.ln1 = nn.LayerNorm(d_model)
         self.ln2 = nn.LayerNorm(d_model)
